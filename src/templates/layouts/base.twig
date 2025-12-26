@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta class="js-meta-viewport" name="viewport" content="width=device-width, height=device-height, initial-scale=1, shrink-to-fit=no, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <title>{% block title %}{% endblock %}</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+{% include '../partials/header.twig' %}
+
+<main>
+    {% block page %}{% endblock %}
+</main>
+
+{% include '../partials/footer.twig' %}
+
+{% for file in scripts %}
+  <script type="module" src="./js/{{ file }}"></script>
+{% endfor %}
+</body>
+</html>

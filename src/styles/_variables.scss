@@ -1,0 +1,29 @@
+$font-primary: "Inter", sans-serif;
+
+/* Colors */
+$color-white: #FFFFFF;
+$color-text-primary: #1B1A1A;
+
+$container-padding-mobile: 24px;
+$container-width: 1440px;
+
+$header-height: 92px;
+$header-height-mobile: 84px;
+
+/* Breakpoints */
+$break-points: (
+  large: 1440px,
+  tablet: 991px,
+  mobile: 375px,
+);
+
+/*
+    --color-white: #FFFFFF;
+    --color-black: #0A0A0A;
+    --color-primary: #F7F8FA;
+    --color-secondary: #EAF2F9;
+    --color-tertiary: #B1CFE833;
+    --color-quaternary: #E2E2E2;
+    --color-danger: #771139;
+    --color-accent: #4D71B6;
+*/

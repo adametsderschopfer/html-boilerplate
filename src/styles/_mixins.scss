@@ -1,0 +1,30 @@
+@mixin font-face($font-name, $file-name, $weight: normal, $style: normal) {
+  @font-face {
+    font-family: quote($font-name);
+    font-display: fallback;
+    src: url($file-name + ".eot");
+    src: url($file-name + ".woff2") format("woff2"),
+    url($file-name + ".woff") format("woff"),
+    url($file-name + ".ttf") format("truetype");
+    font-weight: $weight;
+    font-style: $style;
+  }
+}
+
+@mixin bp-large($type: "max") {
+  @media only screen and (#{$type}-width: map-get($break-points, large)) {
+    @content;
+  }
+}
+
+@mixin bp-tablet($type: "max") {
+  @media only screen and (#{$type}-width: map-get($break-points, tablet)) {
+    @content;
+  }
+}
+
+@mixin bp-mobile($type: "max") {
+  @media only screen and (#{$type}-width: map-get($break-points, mobile)) {
+    @content;
+  }
+}
